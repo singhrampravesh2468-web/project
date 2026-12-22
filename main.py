@@ -1,0 +1,25 @@
+from flask import Flask, render_template, url_for
+
+app = Flask(__name__)
+
+@app.route("/login")
+def login_page():
+    return render_template("login.html")
+
+@app.route("/home")
+def home():
+    return render_template("index.html")
+
+@app.route("/about")
+def about_us():
+    return render_template("about.html")
+
+@app.route("/products")
+def products():
+    return render_template("prod.html")
+
+@app.route("/contact")
+def contact_details():
+    return render_template("cont.html")
+
+app.run(debug=False)

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Sevillana&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <title>Login - SS Kitchen Wares</title>
+    <style>
+        .log-cont{
+            border: 2px solid black;
+            border-radius: 15px;
+            display: block;
+            font-family: Google sans;
+            width: 55vw;
+            height: 60vh;
+            margin: 20vh 22.5vw;
+            box-sizing: border-box;
+            padding: 5vmin;
+            background-color: rgb(245, 242, 242);
+            box-shadow: black 1px 7px 20px 5px;
+            font-size: 18px;
+        }
+        form{
+            margin-top: 3vh;
+        }
+        h2{
+            text-align: center;
+        }
+        input{
+            width: 40vw;
+            padding: 2%;
+            margin-top: 1vh;
+            border-radius: 10px;
+        }
+        .log-cont p{
+            margin-top: 2vh;
+            text-align: center;
+        }
+        button{
+            margin-top: 2.5vh;
+            border-radius: 6px;
+            width: 20vw;
+            border: rgb(23, 159, 244);
+            padding: 1.5%;
+            background-color: rgb(23, 159, 244);
+            font-size: 3vh;
+            font-family: ubuntu;
+        }
+        .log-cont a{
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="log-cont">
+        <h2>Login</h2>
+        <form>
+            <div class="alert" style="color: red; margin: 0.2vh;"></div>
+            <label for="email">* Enter your e-mail address:- </label><br>
+            <input type="email" name="email" id="em" placeholder="Enter your E-mail Address"><br><br>
+            <label for="pass">* Password</label><br>
+            <input type="password" name="pass" id="pw" placeholder="Enter your password">
+            <button type="button" onclick="goToHome()">Next</button>
+        </form>
+        <p>Don't have a account? Click to <a href="sign.html">Sign up</a>.</p>
+    </div>
+    <script>
+        function goToHome() {
+            const email_slot = document.getElementById("em");
+            const emAdd = email_slot ? email_slot.value.trim() : "";
+
+            const pss = document.getElementById("pw");
+            const corpas = pss ? pss.value.trim() : "";
+
+            const alertBox = document.querySelector(".alert");
+
+            if (emAdd === "" && corpas === "") {
+                alertBox.textContent = "Please first enter E-mail and Password!";
+            } else if (emAdd === "") {
+                alertBox.textContent = "Enter E-mail Address!";
+            } else if (corpas === "") {
+                alertBox.textContent = "Enter password!";
+            } else {
+                alertBox.textContent = "";
+                window.location.href = "/home";
+            }
+        }
+    </script>
+</body>
+</html>
