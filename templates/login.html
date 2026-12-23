@@ -84,7 +84,9 @@
                 alertBox.textContent = "Enter password!";
             } else {
                 alertBox.textContent = "";
-                window.location.href = "/home";
+                if (event.key === "Enter"){
+                    window.location.href = "/home";
+                }
             }
         }
     </script>
