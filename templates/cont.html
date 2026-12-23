@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Rampravesh Singh">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SS Kitchen Wares</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Sevillana&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <a href="/home">SS Kitchen Wares</a>
+        </div>
+        <div class="nav">
+            <nav>
+                <ul>
+                    <li><a href="/home">Home</a></li>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/products">Product</a></li>
+                    <li><a id="active" href="/contact">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <style>
+            .conainer{
+                margin: 1.5vh 1.5vw;
+            }
+            .container h3{
+                text-align: center;
+                font-size: 3vh;
+                margin-top: 2vh;
+            }
+            .container ol{
+                margin-left: 2.5vw;
+            }
+            .container ol li{
+                margin-top: 3.5vh;
+                margin-bottom: 0.75vh;
+            }
+            .container ul li{
+                margin-left: 3vw;
+                list-style-type: none;
+                margin-top: 0.5vh;
+            }
+            .container p{display: inline;}
+            .container ul{margin-top: 1.5vh;}
+        </style>
+        <div class="container">
+            <h3>Ways to communicate with us:-</h3>
+            <ol>
+                <li>Emails:- 
+                    <ul>
+                        <li><p>For dealerships and requirements:- </p>sales@sskitchenwares.com</li>
+                        <li><p>For job applications:- </p>jobs@sskitchenwares.com</li>
+                        <li><p>For product enquiries, delivery details, etc:- :- </p>help_support@sskitchenwares.com</li>
+                        <li><p>Customer Care:- </p>consumerhelp@sskitchenwares.com</li>
+                    </ul>
+                </li>
+                <li>Contact numbers:- 
+                    <ul>
+                        <li>+91 XXXXX X5956</li>
+                        <li>+91 XXXXX X4523</li>
+                        <li>+91 XXXXX X7546</li>
+                    </ul>
+                </li>
+                <li>Social Media:- 
+                    <ul>
+                        <li><p>Instagram:- </p><a href="#">Instagram</a></li>
+                        <li><p>WhatsApp:- </p><a href="#">WhatsApp</a></li>
+                        <li><p>FaceBook:- </p><a href="#">FaceBook</a></li>
+                    </ul>
+                </li>
+                <li>Visit Our Office:- 
+                    <ul>
+                        <li>Shop no. 36, Sunshine Business Center, Evershine City, District Palghar, Vasai(East), Mumbai, Maharashtra - 401 208</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+    </main>
+    <footer>
+        <p>Copyright &copy; of Rampravesh P. Singh</p>
+    </footer>
+</body>
+</html>
