@@ -22,4 +22,5 @@ def products():
 def contact_details():
     return render_template("cont.html")
 
-app.run(debug=False)
+if __name__ == '__main__':
+    app.run(debug=True)
