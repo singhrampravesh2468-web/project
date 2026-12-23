@@ -89,9 +89,18 @@
         }
         document.addEventListener("keydown", function(event) {
             if (event.key === "Enter") {
-                window.location.href = "/home"
+                if (emAdd === "" && corpas === "") {
+                alertBox.textContent = "Please first enter E-mail and Password!";
+                } else if (emAdd === "") {
+                    alertBox.textContent = "Enter E-mail Address!";
+                } else if (corpas === "") {
+                    alertBox.textContent = "Enter password!";
+                } else {
+                    alertBox.textContent = "";
+                    window.location.href = "/home";
+                }
             }
-        })
+        });
     </script>
 </body>
 </html>
