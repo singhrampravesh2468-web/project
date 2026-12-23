@@ -29,4 +29,8 @@ def contact_details():
     return render_template("cont.html")
 
 if __name__ == '__main__':
+<<<<<<< HEAD
     app.run(debug=True)
+=======
+    app.run(debug=True)
+>>>>>>> 9dc0c14e72a5c21cb6fedb60ca0b22867ee05c2b
