@@ -71,6 +71,7 @@ footer{
 footer p{
     text-align: center;
     margin: 0;
+    font-size: 2vh;
     padding: 0;
     color: #F1F5F9;
 }
