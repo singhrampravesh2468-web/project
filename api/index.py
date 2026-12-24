@@ -8,11 +8,11 @@ app = Flask(
     static_folder=os.path.join(base_dir, '..', 'static')
 )
 
-# @app.route("/")
-# def login_page():
-#     return render_template("login.html")
-
 @app.route("/")
+def login_page():
+    return render_template("login.html")
+
+@app.route("/home")
 def home():
     return render_template("index.html")
 
