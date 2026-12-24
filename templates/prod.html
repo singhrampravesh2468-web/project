@@ -36,15 +36,18 @@
             .scrollcards{
                 display: flex;
                 overflow: scroll;
+                overflow-scrollbar: auto;
             }
             .cards{
                 border: 1px solid black;
                 border-radius: 10px;
                 box-shadow: black 2px, 3px, 8px, 5px;
                 display: inline-block;
-                height: 40vmin;
-                width: 35vmin;
+                max-height: 40vmin;
+                max-width: 35vmin;
                 margin: 2vmax 3vmin;
+                min-width: 35vmin;
+                min-height: 40vmin;
                 padding: 10px;
             }
             .cards img{
