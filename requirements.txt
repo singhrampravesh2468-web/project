@@ -1,5 +1,5 @@
 Flask
 
 git config --global user.name "singhrampravesh2468-web"
-git config --global user.email "aapka-email@example.com"
+git config --global user.email ".com"
 git config --global credential.helper store
